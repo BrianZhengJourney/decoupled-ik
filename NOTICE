@@ -1,0 +1,8 @@
+YAM decoupled-IK (MuJoCo)
+
+This project vendors the decoupled inverse-kinematics solver from
+vr-teleop-kit (https://github.com/Dream-Machines-Robotics/vr-teleop-kit),
+Copyright Dream Machines / Aurel Arnold, licensed under Apache-2.0 (see
+LICENSE). yam_ik/decoupled_ik.py is a copy of that solver with only the
+model hook and per-arm default tuning changed for the I2RT YAM arm.
+The YAM adapter (yam_ik/yam_model.py), tests, and viewer demo are original.
